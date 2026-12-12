@@ -1,0 +1,141 @@
+{
+  "norway": "Norge",
+  "see": "Se og gjøre",
+  "whats": "Hva skjer",
+  "eat": "Mat og drikke",
+  "stay": "Overnatting",
+  "plan": "Planlegg reisen",
+  "submit": "Meld inn arrangement",
+  "menu": "Meny",
+  "hero": "hva skjer",
+  "today": "I dag",
+  "choose": "Velg datoer",
+  "previous": "Forrige 7 dager",
+  "next": "Neste 7 dager",
+  "stayDates": "Oppholdet ditt",
+  "clearDates": "Fjern datoer",
+  "search": "Søk etter arrangement, artist eller sted…",
+  "week": "Uke",
+  "day": "Dag",
+  "free": "Gratis",
+  "filters": "Filtre",
+  "more": "Flere filtre",
+  "clear": "Fjern alle",
+  "remove": "Fjern",
+  "apply": "Bruk filtre",
+  "price": "Pris",
+  "min": "Fra",
+  "max": "Til",
+  "done": "Ferdig",
+  "close": "Lukk",
+  "dateHint": "Velg én dag eller en start- og sluttdato.",
+  "prevMonth": "Forrige måned",
+  "nextMonth": "Neste måned",
+  "viewDay": "Vis dag",
+  "viewDates": "Vis periode",
+  "noMatch": "Ingen treff",
+  "over": "Ingen flere arrangementer i dag",
+  "live": "Pågår nå",
+  "earlier": "Tidligere i dag ({count})",
+  "fee": "{price} kr",
+  "back": "Tilbake til uken",
+  "count": "Ingen arrangementer | 1 arrangement | {count} arrangementer",
+  "details": "Vis detaljer",
+  "less": "Skjul detaljer",
+  "organiser": "Arrangør",
+  "ask": "Kontakt arrangøren",
+  "sample": "Uavhengig kalenderkonsept · Arrangementer, tider og priser er kun eksempler.",
+  "moreThings": "Mer å gjøre i Tromsø",
+  "explore": "Opplev mer av Tromsø",
+  "availability": "Tips til oppholdet. Sjekk datoer og ledige plasser hos hver arrangør.",
+  "book": "Utforsk turer og aktiviteter",
+  "info": "Turistinformasjon",
+  "monthly": "Måned for måned",
+  "transport": "Transport",
+  "tours": {
+    "fjord": "Fjordturer",
+    "whale": "Hvalsafari",
+    "aurora": "Nordlysturer"
+  },
+  "duration": {
+    "fjord": "3–5 timer",
+    "whale": "6–9 timer",
+    "aurora": "5–8 timer"
+  },
+  "fields": {
+    "types": "Type",
+    "venue": "Stedstype",
+    "time": "Tid",
+    "languages": "Språk",
+    "area": "Område",
+    "audience": "Målgruppe",
+    "access": "Tilgjengelighet",
+    "setting": "Inne / ute",
+    "admission": "Adgang"
+  },
+  "types": {
+    "music": "Konserter og musikk",
+    "theatre": "Teater og show",
+    "comedy": "Standup",
+    "nightlife": "Uteliv",
+    "film": "Kino",
+    "festival": "Festivaler",
+    "art": "Kunst og utstillinger",
+    "sport": "Sport og friluftsliv",
+    "market": "Markeder og mat",
+    "workshop": "Verksteder",
+    "quiz": "Quiz og spill",
+    "social": "Lokale treff"
+  },
+  "venue": {
+    "bar": "Bar / pub",
+    "club": "Nattklubb",
+    "theatre": "Teater",
+    "concertHall": "Konsertsal",
+    "cinema": "Kino",
+    "gallery": "Museum / galleri",
+    "library": "Bibliotek",
+    "cafe": "Restaurant / kafé",
+    "church": "Kirke",
+    "outdoor": "Uteområde",
+    "community": "Kulturhus",
+    "other": "Andre steder"
+  },
+  "time": {
+    "morning": "Morgen (06–12)",
+    "afternoon": "Ettermiddag (12–18)",
+    "evening": "Kveld (18–22)",
+    "night": "Natt (22–06)"
+  },
+  "languages": {
+    "en": "Engelsk",
+    "nb": "Norsk",
+    "any": "Ingen språkkrav",
+    "other": "Andre språk"
+  },
+  "area": {
+    "centre": "Sentrum",
+    "south": "Sør-Tromsøya",
+    "kroken": "Kroken",
+    "valley": "Tromsdalen"
+  },
+  "access": {
+    "wheelchair": "Rullestoltilgang",
+    "toilet": "HC-toalett",
+    "hearing": "Teleslynge"
+  },
+  "audience": {
+    "family": "Familievennlig",
+    "kids": "Barn",
+    "adult": "Voksne",
+    "over18": "18 år og eldre"
+  },
+  "setting": {
+    "inside": "Innendørs",
+    "outside": "Utendørs"
+  },
+  "admission": {
+    "drop": "Ingen påmelding",
+    "ticket": "Krever billett"
+  }
+}

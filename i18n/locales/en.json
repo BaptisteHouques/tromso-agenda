@@ -1,0 +1,141 @@
+{
+  "norway": "Norway",
+  "see": "See & do",
+  "whats": "What's on",
+  "eat": "Eat & drink",
+  "stay": "Where to stay",
+  "plan": "Plan your trip",
+  "submit": "Submit an event",
+  "menu": "Menu",
+  "hero": "what’s on",
+  "today": "Today",
+  "choose": "Choose dates",
+  "previous": "Previous 7 days",
+  "next": "Next 7 days",
+  "stayDates": "Your stay",
+  "clearDates": "Clear dates",
+  "search": "Search events, artists, venues...",
+  "week": "Week",
+  "day": "Day",
+  "free": "Free",
+  "filters": "Filters",
+  "more": "More filters",
+  "clear": "Clear all",
+  "remove": "Remove",
+  "apply": "Apply filters",
+  "price": "Price",
+  "min": "Min",
+  "max": "Max",
+  "done": "Done",
+  "close": "Close",
+  "dateHint": "Pick a day, or select a start and end date.",
+  "prevMonth": "Previous month",
+  "nextMonth": "Next month",
+  "viewDay": "View day",
+  "viewDates": "View dates",
+  "noMatch": "No matching events",
+  "over": "No more events today",
+  "live": "Happening now",
+  "earlier": "Earlier today ({count})",
+  "fee": "{price} NOK",
+  "back": "Back to week",
+  "count": "No events | 1 event | {count} events",
+  "details": "View event details",
+  "less": "Hide details",
+  "organiser": "Organiser",
+  "ask": "Check with the organiser",
+  "sample": "Independent calendar concept · Events, times and prices are for demonstration only.",
+  "moreThings": "More things to do in Tromsø",
+  "explore": "Explore more of Tromsø",
+  "availability": "Ideas for your stay. Check dates and availability with each operator.",
+  "book": "Explore tours & activities",
+  "info": "Tourist information",
+  "monthly": "Month by month",
+  "transport": "Getting around",
+  "tours": {
+    "fjord": "Fjord excursions",
+    "whale": "Whale watching",
+    "aurora": "Northern lights tours"
+  },
+  "duration": {
+    "fjord": "3–5 hours",
+    "whale": "6–9 hours",
+    "aurora": "5–8 hours"
+  },
+  "fields": {
+    "types": "Event type",
+    "venue": "Venue type",
+    "time": "Time",
+    "languages": "Language",
+    "area": "Location",
+    "audience": "Audience",
+    "access": "Accessibility",
+    "setting": "Indoor / outdoor",
+    "admission": "Admission"
+  },
+  "types": {
+    "music": "Concerts & music",
+    "theatre": "Theatre & shows",
+    "comedy": "Comedy",
+    "nightlife": "Nightlife",
+    "film": "Cinema",
+    "festival": "Festivals",
+    "art": "Arts & exhibitions",
+    "sport": "Sport & outdoors",
+    "market": "Markets & food",
+    "workshop": "Workshops",
+    "quiz": "Quizzes & games",
+    "social": "Community events"
+  },
+  "venue": {
+    "bar": "Bar / pub",
+    "club": "Nightclub",
+    "theatre": "Theatre",
+    "concertHall": "Concert hall",
+    "cinema": "Cinema",
+    "gallery": "Museum / gallery",
+    "library": "Library",
+    "cafe": "Restaurant / café",
+    "church": "Church",
+    "outdoor": "Outdoor space",
+    "community": "Community centre",
+    "other": "Other venues"
+  },
+  "time": {
+    "morning": "Morning (06–12)",
+    "afternoon": "Afternoon (12–18)",
+    "evening": "Evening (18–22)",
+    "night": "Night (22–06)"
+  },
+  "languages": {
+    "en": "English",
+    "nb": "Norwegian",
+    "any": "No language required",
+    "other": "Other languages"
+  },
+  "area": {
+    "centre": "City centre",
+    "south": "Sør-Tromsøya",
+    "kroken": "Kroken",
+    "valley": "Tromsdalen"
+  },
+  "access": {
+    "wheelchair": "Wheelchair accessible",
+    "toilet": "Accessible toilets",
+    "hearing": "Hearing loop"
+  },
+  "audience": {
+    "family": "Family-friendly",
+    "kids": "Children",
+    "adult": "Adults",
+    "over18": "Ages 18+"
+  },
+  "setting": {
+    "inside": "Indoor",
+    "outside": "Outdoor"
+  },
+  "admission": {
+    "drop": "No booking required",
+    "ticket": "Ticket required"
+  }
+}

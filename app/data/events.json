@@ -1,0 +1,703 @@
+[
+  {
+    "weekdays": [3],
+    "time": "08:00",
+    "duration": 60,
+    "title": {
+      "en": "Dawn Swim Club",
+      "nb": "Morgenbad"
+    },
+    "venue": "park",
+    "types": ["sport"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["adult"],
+    "admission": "drop",
+    "organiser": "Tromsø Swim Club",
+    "description": {
+      "en": "Meet on the beach for a group swim and hot chocolate. Bring your own towel.",
+      "nb": "Møt opp på stranda for fellesbad og varm sjokolade. Ta med håndkle."
+    },
+    "photo": "swim"
+  },
+  {
+    "weekdays": [4],
+    "time": "09:00",
+    "duration": 90,
+    "title": {
+      "en": "Harbour Run",
+      "nb": "Havneløpet"
+    },
+    "venue": "harbour",
+    "types": ["sport"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Tromsø Løpeklubb",
+    "description": {
+      "en": "Join the local running group for a relaxed 5 km along the waterfront.",
+      "nb": "Bli med den lokale løpegruppa på en rolig femkilometer langs kaia."
+    },
+    "photo": "walk"
+  },
+  {
+    "weekdays": [0],
+    "time": "09:30",
+    "duration": 120,
+    "title": {
+      "en": "Sunday Sketch Club",
+      "nb": "Søndagstegning"
+    },
+    "venue": "cafe",
+    "types": ["workshop"],
+    "price": 0,
+    "languages": ["en", "nb"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Tromsø Sketch Club",
+    "photo": "cafe",
+    "description": {
+      "en": "Bring a sketchbook and draw the streets of Tromsø with local illustrators.",
+      "nb": "Ta med skissebok og tegn Tromsøs gater sammen med lokale illustratører."
+    }
+  },
+  {
+    "weekdays": [0, 3],
+    "time": "10:00",
+    "duration": 240,
+    "title": {
+      "en": "Arctic Food Market",
+      "nb": "Arktisk matmarked"
+    },
+    "venue": "square",
+    "types": ["market"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Smak i Nord",
+    "description": {
+      "en": "Meet local producers selling smoked fish, cheese, baked goods and preserves.",
+      "nb": "Møt lokale produsenter som selger røkt fisk, ost, bakst og syltetøy."
+    },
+    "photo": "food"
+  },
+  {
+    "weekdays": [1],
+    "time": "10:00",
+    "duration": 180,
+    "title": {
+      "en": "Northern Perspectives",
+      "nb": "Nordlige perspektiver"
+    },
+    "venue": "gallery",
+    "types": ["art"],
+    "price": 120,
+    "languages": ["en", "nb"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Nordnorsk Kunstmuseum",
+    "photo": "gallery",
+    "description": {
+      "en": "A selection of paintings and prints exploring life along the Arctic coast.",
+      "nb": "Malerier og grafikk som skildrer livet langs den arktiske kysten."
+    }
+  },
+  {
+    "weekdays": [2, 6],
+    "time": "10:00",
+    "duration": 120,
+    "title": {
+      "en": "Glassblowing Workshop",
+      "nb": "Glassblåserverksted"
+    },
+    "venue": "glass",
+    "types": ["workshop"],
+    "price": 390,
+    "languages": ["en", "nb"],
+    "audience": ["adult"],
+    "admission": "ticket",
+    "organiser": "Blåst",
+    "description": {
+      "en": "Make a small glass ornament with a local glass artist. All materials are included.",
+      "nb": "Lag en liten glassfigur med en lokal glasskunstner. Alt utstyr er inkludert."
+    }
+  },
+  {
+    "weekdays": [4],
+    "time": "10:30",
+    "duration": 120,
+    "title": {
+      "en": "Coffee & Conversation",
+      "nb": "Kaffe og prat"
+    },
+    "venue": "library",
+    "types": ["social"],
+    "price": 0,
+    "languages": ["en", "nb", "other"],
+    "audience": ["adult"],
+    "admission": "drop",
+    "organiser": "Tromsø Språkkafé",
+    "photo": "cafe",
+    "description": {
+      "en": "Practise Norwegian or English over coffee. Beginners are welcome.",
+      "nb": "Øv på norsk eller engelsk over en kopp kaffe. Nybegynnere er velkomne."
+    }
+  },
+  {
+    "weekdays": [1, 4],
+    "time": "11:00",
+    "duration": 90,
+    "title": {
+      "en": "Stories from the North",
+      "nb": "Fortellinger fra nord"
+    },
+    "venue": "kroken",
+    "types": ["social"],
+    "price": 0,
+    "languages": ["nb"],
+    "audience": ["kids", "family"],
+    "admission": "drop",
+    "organiser": "Kroken bibliotek",
+    "description": {
+      "en": "Hear Arctic folk tales and help bring the stories to life with shadow puppets.",
+      "nb": "Hør nordnorske folkeeventyr og bli med på skyggeteater."
+    }
+  },
+  {
+    "weekdays": [2, 5],
+    "time": "11:00",
+    "duration": 180,
+    "title": {
+      "en": "Arctic Photo Festival",
+      "nb": "Arktisk fotofestival"
+    },
+    "venue": "kunst",
+    "types": ["festival", "art"],
+    "price": 80,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Nordlys Foto",
+    "description": {
+      "en": "A group exhibition of landscape photography by artists from northern Norway.",
+      "nb": "En fellesutstilling av landskapsbilder fra Nord-Norge."
+    },
+    "photo": "bridge"
+  },
+  {
+    "weekdays": [0, 3, 6],
+    "time": "11:30",
+    "duration": 60,
+    "title": {
+      "en": "Acoustic Brunch",
+      "nb": "Akustisk brunsj"
+    },
+    "venue": "cafe",
+    "types": ["music", "market"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Ingrid Mo Duo",
+    "photo": "cafe",
+    "description": {
+      "en": "Ingrid Mo and Eirik Strand play acoustic folk music. Food is sold separately.",
+      "nb": "Ingrid Mo og Eirik Strand spiller akustisk folkemusikk. Mat kjøpes separat."
+    }
+  },
+  {
+    "weekdays": [6],
+    "time": "12:00",
+    "duration": 120,
+    "title": {
+      "en": "Kreativ lørdag",
+      "nb": "Kreativ lørdag"
+    },
+    "venue": "kroken",
+    "types": ["workshop"],
+    "price": 0,
+    "languages": ["nb"],
+    "audience": ["kids", "family"],
+    "admission": "drop",
+    "organiser": "Kroken bibliotek",
+    "description": {
+      "en": "Creative workshop for children. Children under seven must be accompanied by an adult.",
+      "nb": "Kreativt verksted for barn. Barn under sju år må ha med en voksen."
+    }
+  },
+  {
+    "weekdays": [1, 3],
+    "time": "12:30",
+    "duration": 45,
+    "title": {
+      "en": "Lunchtime Organ Recital",
+      "nb": "Lunsjkonsert"
+    },
+    "venue": "cathedral",
+    "types": ["music"],
+    "price": 100,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Domkirkens musikk",
+    "description": {
+      "en": "A short recital of Nordic organ music in the wooden cathedral.",
+      "nb": "En kort konsert med nordisk orgelmusikk i trekatedralen."
+    },
+    "photo": "concert"
+  },
+  {
+    "weekdays": [0, 4],
+    "time": "13:00",
+    "duration": 105,
+    "title": {
+      "en": "Family Film Club",
+      "nb": "Familiekino"
+    },
+    "venue": "focus",
+    "types": ["film"],
+    "price": 95,
+    "languages": ["nb"],
+    "audience": ["kids", "family"],
+    "admission": "ticket",
+    "organiser": "Aurora Kino",
+    "description": {
+      "en": "A family screening with Norwegian dialogue and a short introduction.",
+      "nb": "Familievisning med norsk tale og en kort introduksjon."
+    }
+  },
+  {
+    "weekdays": [2, 5],
+    "time": "13:00",
+    "duration": 100,
+    "title": {
+      "en": "City Photo Walk",
+      "nb": "Fotovandring"
+    },
+    "venue": "square",
+    "types": ["art", "workshop"],
+    "price": 0,
+    "languages": ["en", "nb"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Frida Berg",
+    "description": {
+      "en": "Join photographer Frida Berg on a street photography walk. A phone camera is enough.",
+      "nb": "Bli med Frida Berg på fotovandring i byen. Mobilkamera er nok."
+    },
+    "photo": "town"
+  },
+  {
+    "weekdays": [0, 6],
+    "time": "14:00",
+    "duration": 120,
+    "title": {
+      "en": "Reindeer Race Festival",
+      "nb": "Reinkappkjøring"
+    },
+    "venue": "square",
+    "types": ["festival", "sport"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Tromsø Festival",
+    "description": {
+      "en": "Watch the races from the marked spectator areas along the main street.",
+      "nb": "Se løpene fra publikumsområdene langs hovedgata."
+    },
+    "photo": "race"
+  },
+  {
+    "weekdays": [1, 4],
+    "time": "14:30",
+    "duration": 90,
+    "title": {
+      "en": "Arctic Architecture",
+      "nb": "Arktisk arkitektur"
+    },
+    "venue": "arctic",
+    "types": ["art"],
+    "price": 120,
+    "languages": ["en"],
+    "audience": ["adult"],
+    "admission": "ticket",
+    "organiser": "Tromsdalen Kultur",
+    "description": {
+      "en": "A talk about the history, glasswork and distinctive shape of the Arctic Cathedral.",
+      "nb": "Et foredrag om historien, glasskunsten og formen til Ishavskatedralen."
+    },
+    "photo": "bridge"
+  },
+  {
+    "weekdays": [3, 5],
+    "time": "15:00",
+    "duration": 150,
+    "title": {
+      "en": "Open Ski Session",
+      "nb": "Åpen skitrening"
+    },
+    "venue": "alpine",
+    "types": ["sport"],
+    "price": 160,
+    "languages": ["en", "nb"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Kroken IL",
+    "description": {
+      "en": "An afternoon ski session for families. Bring your own equipment.",
+      "nb": "Skitrening for familier. Ta med eget utstyr."
+    },
+    "photo": "ski"
+  },
+  {
+    "weekdays": [1, 2],
+    "time": "16:30",
+    "duration": 120,
+    "title": {
+      "en": "Knitting Café",
+      "nb": "Strikkekafé"
+    },
+    "venue": "kroken",
+    "types": ["workshop", "social"],
+    "price": 0,
+    "languages": ["nb", "en"],
+    "audience": ["adult"],
+    "admission": "drop",
+    "organiser": "Kroken bibliotek",
+    "description": {
+      "en": "Bring a knitting project and swap tips with other makers. Open to beginners.",
+      "nb": "Ta med strikketøy og del tips med andre. Nybegynnere er velkomne."
+    }
+  },
+  {
+    "weekdays": [0, 4, 6],
+    "time": "17:00",
+    "duration": 75,
+    "title": {
+      "en": "The Snow Queen",
+      "nb": "Snødronningen"
+    },
+    "venue": "theatre",
+    "types": ["theatre"],
+    "price": 190,
+    "languages": ["nb"],
+    "audience": ["family", "kids"],
+    "admission": "ticket",
+    "organiser": "Hålogaland Teater",
+    "description": {
+      "en": "A stage adaptation of the fairy tale, performed in Norwegian for ages six and up.",
+      "nb": "Et eventyr på scenen, spilt på norsk for barn fra seks år."
+    }
+  },
+  {
+    "weekdays": [3, 5],
+    "time": "17:30",
+    "duration": 90,
+    "title": {
+      "en": "Community Choir",
+      "nb": "Åpent kor"
+    },
+    "venue": "house",
+    "types": ["social", "music"],
+    "price": 0,
+    "languages": ["nb"],
+    "audience": ["family"],
+    "admission": "drop",
+    "organiser": "Tromsø Sangkor",
+    "description": {
+      "en": "Sing together with the local choir at an open rehearsal. Sheet music is provided.",
+      "nb": "Syng sammen med det lokale koret på åpen øvelse. Du får noter."
+    }
+  },
+  {
+    "weekdays": [0, 2, 5],
+    "time": "18:00",
+    "duration": 115,
+    "title": {
+      "en": "Nordic Film Night",
+      "nb": "Nordisk filmkveld"
+    },
+    "venue": "cinema",
+    "types": ["film"],
+    "price": 145,
+    "languages": ["en", "nb"],
+    "audience": ["adult"],
+    "admission": "ticket",
+    "organiser": "Tromsø Filmklubb",
+    "description": {
+      "en": "A Nordic feature film with English subtitles, followed by a discussion.",
+      "nb": "En nordisk spillefilm med engelske undertekster og samtale etterpå."
+    }
+  },
+  {
+    "weekdays": [1, 4, 6],
+    "time": "18:30",
+    "duration": 105,
+    "title": {
+      "en": "Arctic Pub Quiz",
+      "nb": "Arktisk pubquiz"
+    },
+    "venue": "pub",
+    "types": ["quiz"],
+    "price": 0,
+    "languages": ["en"],
+    "audience": ["over18"],
+    "admission": "drop",
+    "organiser": "Havna Quiz Club",
+    "photo": "pub",
+    "description": {
+      "en": "Six rounds in English. Come on your own or bring a team of up to five.",
+      "nb": "Seks runder på engelsk. Kom alene eller ta med et lag på opptil fem."
+    }
+  },
+  {
+    "weekdays": [2, 3],
+    "time": "18:30",
+    "duration": 90,
+    "title": {
+      "en": "Midnight Sun Stories",
+      "nb": "Midnattssolhistorier"
+    },
+    "venue": "house",
+    "types": ["theatre"],
+    "price": 220,
+    "languages": ["en"],
+    "audience": ["adult"],
+    "admission": "ticket",
+    "organiser": "Arctic Players",
+    "description": {
+      "en": "Three short plays inspired by summer nights above the Arctic Circle.",
+      "nb": "Tre korte skuespill inspirert av sommernetter nord for polarsirkelen."
+    }
+  },
+  {
+    "weekdays": [0, 5],
+    "time": "19:00",
+    "duration": 90,
+    "title": {
+      "en": "Chamber Music by Candlelight",
+      "nb": "Kammermusikk i stearinlys"
+    },
+    "venue": "cathedral",
+    "types": ["music"],
+    "price": 280,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Arctic Quartet",
+    "description": {
+      "en": "The Arctic Quartet plays Grieg and contemporary Norwegian composers.",
+      "nb": "Arctic Quartet spiller Grieg og norske samtidskomponister."
+    },
+    "photo": "concert"
+  },
+  {
+    "weekdays": [1, 3, 4],
+    "time": "19:30",
+    "duration": 120,
+    "title": {
+      "en": "Board Game Night",
+      "nb": "Brettspillkveld"
+    },
+    "venue": "student",
+    "types": ["quiz", "social"],
+    "price": 0,
+    "languages": ["en", "nb"],
+    "audience": ["over18"],
+    "admission": "drop",
+    "organiser": "Driv Spillklubb",
+    "description": {
+      "en": "Choose from a library of board games. Hosts can help you find a table.",
+      "nb": "Velg blant mange brettspill. Vertene hjelper deg med å finne et bord."
+    }
+  },
+  {
+    "weekdays": [2, 4, 6],
+    "time": "20:00",
+    "duration": 75,
+    "title": {
+      "en": "Norwegian-ing",
+      "nb": "Norwegian-ing"
+    },
+    "venue": "amt",
+    "types": ["comedy"],
+    "price": 265,
+    "languages": ["en"],
+    "audience": ["over18"],
+    "admission": "ticket",
+    "organiser": "English Comedy Nights",
+    "description": {
+      "en": "A stand-up show about making a home in Norway, followed by audience questions.",
+      "nb": "Standup om å finne seg til rette i Norge, med spørsmål fra publikum etterpå."
+    },
+    "photo": "comedy"
+  },
+  {
+    "weekdays": [0, 3, 5],
+    "time": "20:00",
+    "duration": 120,
+    "title": {
+      "en": "Northern Lights Concert",
+      "nb": "Nordlyskonsert"
+    },
+    "venue": "arctic",
+    "types": ["music"],
+    "price": 320,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Aurora Ensemble",
+    "description": {
+      "en": "A live string performance inspired by the changes of light in the Arctic.",
+      "nb": "En strykekonsert inspirert av lyset i Arktis."
+    },
+    "photo": "bridge"
+  },
+  {
+    "weekdays": [1],
+    "time": "20:00",
+    "duration": 90,
+    "title": {
+      "en": "International Open Mic",
+      "nb": "Internasjonal åpen mikrofon"
+    },
+    "venue": "amt",
+    "types": ["comedy"],
+    "price": 0,
+    "languages": ["en", "other"],
+    "audience": ["over18"],
+    "admission": "drop",
+    "organiser": "English Comedy Nights",
+    "description": {
+      "en": "An open stage for stand-up, stories and spoken word. Sign up at the door.",
+      "nb": "Åpen scene for standup og fortellinger. Meld deg på i døra."
+    },
+    "photo": "comedy"
+  },
+  {
+    "weekdays": [3, 6],
+    "time": "21:00",
+    "duration": 100,
+    "title": {
+      "en": "TØFL Live",
+      "nb": "TØFL live"
+    },
+    "venue": "brewery",
+    "types": ["music"],
+    "price": 345,
+    "languages": ["nb"],
+    "audience": ["over18"],
+    "admission": "ticket",
+    "organiser": "TØFL",
+    "description": {
+      "en": "Norwegian indie pop at Bryggeriet Scene. Doors open at 20:00.",
+      "nb": "Norsk indiepop på Bryggeriet Scene. Dørene åpner kl. 20.00."
+    }
+  },
+  {
+    "weekdays": [1, 2, 4],
+    "time": "21:00",
+    "duration": 120,
+    "title": {
+      "en": "Jazz Jam",
+      "nb": "Jazzjam"
+    },
+    "venue": "pub",
+    "types": ["music", "nightlife"],
+    "price": 0,
+    "languages": ["any"],
+    "audience": ["over18"],
+    "admission": "drop",
+    "organiser": "Havna Jazz Club",
+    "photo": "pub",
+    "description": {
+      "en": "An open jam with local musicians. Bring an instrument or come to listen.",
+      "nb": "Åpen jam med lokale musikere. Ta med et instrument eller kom for å lytte."
+    }
+  },
+  {
+    "weekdays": [0, 5],
+    "time": "21:30",
+    "duration": 90,
+    "title": {
+      "en": "Blues at Blårock",
+      "nb": "Blues på Blårock"
+    },
+    "venue": "blue",
+    "types": ["music", "nightlife"],
+    "price": 180,
+    "languages": ["en"],
+    "audience": ["over18"],
+    "admission": "ticket",
+    "organiser": "Midnight Blues Band",
+    "photo": "pub",
+    "description": {
+      "en": "Midnight Blues Band play a live set of electric blues and soul.",
+      "nb": "Midnight Blues Band spiller elektrisk blues og soul."
+    }
+  },
+  {
+    "weekdays": [3, 4, 5, 6],
+    "time": "22:00",
+    "duration": 115,
+    "title": {
+      "en": "Arctic Disco",
+      "nb": "Arktisk disko"
+    },
+    "venue": "club",
+    "types": ["nightlife"],
+    "price": 120,
+    "languages": ["any"],
+    "audience": ["over18"],
+    "admission": "ticket",
+    "organiser": "DJ Sol",
+    "description": {
+      "en": "DJ Sol brings disco and house to the dance floor.",
+      "nb": "DJ Sol spiller disko og house på dansegulvet."
+    }
+  },
+  {
+    "weekdays": [0, 1, 2],
+    "time": "22:15",
+    "duration": 90,
+    "title": {
+      "en": "Late Night Cinema",
+      "nb": "Senkino"
+    },
+    "venue": "cinema",
+    "types": ["film"],
+    "price": 120,
+    "languages": ["en"],
+    "audience": ["adult"],
+    "admission": "ticket",
+    "organiser": "Verdensteatret",
+    "description": {
+      "en": "A late screening of a classic film in English.",
+      "nb": "En sen visning av en filmklassiker på engelsk."
+    }
+  },
+  {
+    "weekdays": [0, 3, 5, 6],
+    "time": "23:00",
+    "duration": 55,
+    "title": {
+      "en": "Midnight Concert",
+      "nb": "Midnattskonsert"
+    },
+    "venue": "cathedral",
+    "types": ["music"],
+    "price": 295,
+    "languages": ["any"],
+    "audience": ["family"],
+    "admission": "ticket",
+    "organiser": "Tromsø Domkor",
+    "description": {
+      "en": "Choir and organ music in Tromsø Cathedral on Kirkegata. Doors open at 22:30.",
+      "nb": "Kor og orgel i Tromsø domkirke i Kirkegata. Dørene åpner kl. 22.30."
+    },
+    "photo": "concert"
+  }
+]

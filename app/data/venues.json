@@ -1,0 +1,156 @@
+{
+  "square": {
+    "name": "Stortorget",
+    "address": "Stortorget",
+    "type": "outdoor",
+    "area": "centre",
+    "access": ["wheelchair"]
+  },
+  "harbour": {
+    "name": "Tromsø Harbour",
+    "address": "Samuel Arnesens gate 5",
+    "type": "outdoor",
+    "area": "centre",
+    "access": ["wheelchair"]
+  },
+  "cafe": {
+    "name": "Kaffebønna",
+    "address": "Strandtorget 1",
+    "type": "cafe",
+    "area": "centre",
+    "access": ["wheelchair"]
+  },
+  "park": {
+    "name": "Telegrafbukta",
+    "address": "Mellomvegen",
+    "type": "outdoor",
+    "area": "south",
+    "access": []
+  },
+  "kroken": {
+    "name": "Kroken bibliotek",
+    "address": "Kroken bydelshus",
+    "type": "library",
+    "area": "kroken",
+    "access": ["wheelchair", "toilet"]
+  },
+  "library": {
+    "name": "Tromsø bibliotek",
+    "address": "Grønnegata 94",
+    "type": "library",
+    "area": "centre",
+    "access": ["wheelchair", "toilet", "hearing"]
+  },
+  "gallery": {
+    "name": "Nordnorsk Kunstmuseum",
+    "address": "Sjøgata 1",
+    "type": "gallery",
+    "area": "centre",
+    "access": ["wheelchair", "toilet"]
+  },
+  "glass": {
+    "name": "Glasshytta Blåst",
+    "address": "Peder Hansens gate 4",
+    "type": "other",
+    "area": "centre",
+    "access": []
+  },
+  "kunst": {
+    "name": "Tromsø Kunstforening",
+    "address": "Muségata 2",
+    "type": "gallery",
+    "area": "south",
+    "access": ["wheelchair"]
+  },
+  "alpine": {
+    "name": "Kroken Alpinsenter",
+    "address": "Kroken",
+    "type": "outdoor",
+    "area": "kroken",
+    "access": []
+  },
+  "focus": {
+    "name": "Aurora Kino Fokus",
+    "address": "Grønnegata 100",
+    "type": "cinema",
+    "area": "centre",
+    "access": ["wheelchair", "toilet", "hearing"]
+  },
+  "theatre": {
+    "name": "Hålogaland Teater",
+    "address": "Teaterplassen 1",
+    "type": "theatre",
+    "area": "south",
+    "access": ["wheelchair", "toilet", "hearing"]
+  },
+  "student": {
+    "name": "Driv",
+    "address": "Storgata 6",
+    "type": "concertHall",
+    "area": "centre",
+    "access": ["wheelchair", "toilet"]
+  },
+  "brewery": {
+    "name": "Bryggeriet Scene",
+    "address": "Storgata 4",
+    "type": "concertHall",
+    "area": "centre",
+    "access": ["wheelchair"]
+  },
+  "pub": {
+    "name": "Havna Pub",
+    "address": "Kaigata 4",
+    "type": "bar",
+    "area": "centre",
+    "access": []
+  },
+  "amt": {
+    "name": "Amtmandens",
+    "address": "Grønnegata 83",
+    "type": "bar",
+    "area": "centre",
+    "access": []
+  },
+  "blue": {
+    "name": "Blårock Café",
+    "address": "Strandgata 14",
+    "type": "bar",
+    "area": "centre",
+    "access": []
+  },
+  "club": {
+    "name": "Storgata Camping",
+    "address": "Storgata 7",
+    "type": "club",
+    "area": "centre",
+    "access": ["wheelchair"]
+  },
+  "cathedral": {
+    "name": "Tromsø Cathedral",
+    "address": "Kirkegata 7",
+    "type": "church",
+    "area": "centre",
+    "access": ["wheelchair", "hearing"]
+  },
+  "arctic": {
+    "name": "Arctic Cathedral",
+    "address": "Hans Nilsens veg 41",
+    "type": "church",
+    "area": "valley",
+    "access": ["wheelchair", "toilet"]
+  },
+  "house": {
+    "name": "KulturHuset",
+    "address": "Erling Bangsunds plass 1",
+    "type": "community",
+    "area": "centre",
+    "access": ["wheelchair", "toilet", "hearing"]
+  },
+  "cinema": {
+    "name": "Verdensteatret",
+    "address": "Storgata 93",
+    "type": "cinema",
+    "area": "centre",
+    "access": []
+  }
+}
