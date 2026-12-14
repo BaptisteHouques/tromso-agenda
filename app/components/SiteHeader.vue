@@ -52,8 +52,8 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', outside))
     </div>
   </header>
   <div class="hero">
-    <img src="/images/race.webp" alt="" fetchpriority="high">
+    <img src="~/assets/images/comedy-hero.jpg" width="1543" height="600" alt="" fetchpriority="high">
     <div class="wrap"><h1>{{ $t('hero') }}</h1></div>
-    <small>© Vegard Stien</small>
+    <small>© {{ photoCredits.comedy }}</small>
   </div>
 </template>
