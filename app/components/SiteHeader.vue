@@ -35,7 +35,7 @@ onBeforeUnmount(() => document.removeEventListener('pointerdown', outside))
       </div>
     </div>
     <div class="navigation wrap">
-      <a class="wordmark" href="https://www.visittromso.no/" aria-label="Visit Tromsø">Tromsø<span aria-hidden="true">✳</span></a>
+      <a class="wordmark" href="https://www.visittromso.no/" aria-label="Visit Tromsø">Tromsø</a>
       <nav :class="{ open: menu }" @click="closeMenus">
         <a href="https://www.visittromso.no/see-do">{{ $t('see') }}</a>
         <a href="#agenda" aria-current="page">{{ $t('whats') }}</a>

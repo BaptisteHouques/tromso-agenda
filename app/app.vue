@@ -72,7 +72,7 @@ function switchView(day: number | null) {
   </main>
   <footer>
     <div class="wrap">
-      <a class="wordmark" href="https://www.visittromso.no/">Tromsø<span aria-hidden="true">✳</span></a>
+      <a class="wordmark" href="https://www.visittromso.no/">Tromsø</a>
       <a href="https://www.visittromso.no/tourist-information">{{ t('info') }} <ArrowUpRight /></a>
       <a href="https://www.visittromso.no/whats-on-month-to-month">{{ t('monthly') }} <ArrowUpRight /></a>
       <a href="https://www.visittromso.no/getting-around">{{ t('transport') }} <ArrowUpRight /></a>

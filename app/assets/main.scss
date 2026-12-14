@@ -83,7 +83,6 @@ header { position: relative; z-index: 5; }
 .wordmark {
   display: inline-flex; align-items: center; font-size: 36px; line-height: 1;
   letter-spacing: -.085em; font-weight: 1000; text-transform: uppercase; transform: skew(-8deg);
-  span { font-size: .73em; color: var(--orange); transform: skew(8deg); margin: 0 0 .45em .13em; }
 }
 .hero {
   position: relative; isolation: isolate; display: flex; height: clamp(165px, 13.8vw, 232px);
