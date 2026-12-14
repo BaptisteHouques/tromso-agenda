@@ -5,3 +5,8 @@ dist/
 .cache/
 .env
 *.log
+
+# Generated from public/favicon.svg by Nuxt
+/public/favicon.ico
+/public/apple-touch-icon.png
+/public/android-chrome-512x512.png

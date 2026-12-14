@@ -1,13 +1,12 @@
 import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
-import { mkdir, writeFile } from 'node:fs/promises'
-import { join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { writeFile } from 'node:fs/promises'
 import { favicons } from 'favicons'
 
-const icon = readFileSync(new URL('./public/favicon.svg', import.meta.url))
-const version = createHash('sha256').update(icon).digest('hex').slice(0, 12)
-const site = process.env.DEPLOY_PRIME_URL || process.env.URL || 'https://tromso-agenda.netlify.app'
+const publicDir = new URL('./public/', import.meta.url)
+const icon = readFileSync(new URL('favicon.svg', publicDir))
+const version = createHash('sha256').update('icons-v2').update(icon).digest('hex').slice(0, 12)
+const site = process.env.URL || 'https://tromso-agenda.netlify.app'
 const preview = new URL(`/android-chrome-512x512.png?v=${version}`, site).href
 
 export default defineNuxtConfig({
@@ -17,9 +16,8 @@ export default defineNuxtConfig({
   modules: ['@nuxtjs/i18n'],
   watch: ['public/favicon.svg'],
   hooks: {
-    async 'nitro:config'(config) {
-      // Serve conventional fallback paths without committing copies of the SVG.
-      const dir = fileURLToPath(new URL('./.nuxt/icons/', import.meta.url))
+    async 'modules:before'() {
+      // Generate alongside the SVG before Nuxt collects the public assets.
       const { images } = await favicons(icon, {
         icons: {
           favicons: ['favicon.ico'],
@@ -31,10 +29,7 @@ export default defineNuxtConfig({
         },
         output: { images: true, files: false, html: false },
       })
-      await mkdir(dir, { recursive: true })
-      await Promise.all(images.map(image => writeFile(join(dir, image.name), image.contents)))
-      config.publicAssets ??= []
-      config.publicAssets.push({ dir, baseURL: '/', maxAge: 0 })
+      await Promise.all(images.map(image => writeFile(new URL(image.name, publicDir), image.contents)))
     },
   },
   css: [
